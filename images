@@ -1,0 +1,17 @@
+const products = [
+  {
+    name: "Veuve Clicquot",
+    price: 85,
+    img: "images/veuve.jpg"
+  },
+  {
+    name: "Moët & Chandon",
+    price: 75,
+    img: "images/moet.jpg"
+  },
+  {
+    name: "Dom Pérignon",
+    price: 220,
+    img: "images/dom.jpg"
+  }
+];

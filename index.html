@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Champagne Premium</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>🍾 Champagne Premium</h1>
+<p>Le meilleur champagne de France livré chez vous</p>
+
+<h2>Nos Champagnes</h2>
+<div class="products"></div>
+
+<div id="cart"></div>
+
+<h2>Créer un compte</h2>
+
+<input id="email" type="text" placeholder="Email ou téléphone"><br><br>
+<input id="password" type="password" placeholder="Mot de passe"><br><br>
+<input id="confirmPassword" type="password" placeholder="Confirmer le mot de passe"><br><br>
+
+<button onclick="createAccount()">S'inscrire</button>
+
+<br><br>
+
+<button onclick="checkout()">Payer 💳</button>
+
+<!-- WHATSAPP -->
+<a href="https://wa.me/2290141778074?text=Bonjour%20je%20veux%20acheter%20du%20champagne"
+target="_blank"
+style="
+position: fixed;
+bottom: 20px;
+right: 20px;
+background: green;
+color: white;
+padding: 15px;
+border-radius: 50%;
+text-decoration: none;
+font-size: 20px;
+z-index: 1000;
+">
+💬
+</a>
+
+<script src="script.js"></script>
+
+</body>
+</html>
